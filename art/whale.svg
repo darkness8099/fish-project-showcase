@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" role="img" aria-labelledby="title">
+<title id="title">干饭鱼的午餐：一条鲸鱼游向一碗米饭</title>
+<defs><linearGradient id="sea" x2="1" y2=".45" gradientUnits="objectBoundingBox"><stop stop-color="#123553"/><stop offset="1" stop-color="#247a82"/></linearGradient></defs>
+<rect width="840" height="190" rx="18" fill="url(#sea)"/>
+<g fill="none" stroke="#83cbce" opacity=".34" stroke-width="2"><path d="M0 148q80-20 160 0t160 0t160 0t160 0t200 0M0 159q80-20 160 0t160 0t160 0t160 0t200 0"/><circle cx="179" cy="58" r="6"/><circle cx="193" cy="39" r="3"/><circle cx="480" cy="55" r="5"/><circle cx="495" cy="40" r="3"/></g>
+<path d="M264 94q-30-34-59-26 5 22 30 34-19 2-29 18 33 4 57-10 35 40 100 30 59-8 61-42 3-37-47-42-59-8-113 38z" fill="#8bd3db"/>
+<path d="M296 123q77 27 124-16-13 36-72 37-31 0-52-21z" fill="#e0f2e8"/><path d="M337 110q-4 22-29 29 4-17 12-26" fill="#5aaaba"/><circle cx="395" cy="86" r="4" fill="#10394c"/><path d="M397 102q10 6 18-1" fill="none" stroke="#226477" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="#fff0cf"><circle cx="559" cy="89" r="12"/><circle cx="572" cy="83" r="14"/><circle cx="587" cy="85" r="13"/><circle cx="598" cy="90" r="10"/></g><path d="M542 93h71q-6 31-35 31t-36-31" fill="#f28c72"/><path d="M545 99h64" stroke="#ffe4c6" stroke-width="3"/><path d="M567 126h23" stroke="#f28c72" stroke-width="5" stroke-linecap="round"/>
+</svg>
